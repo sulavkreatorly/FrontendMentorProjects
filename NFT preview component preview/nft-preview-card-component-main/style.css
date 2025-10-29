@@ -70,7 +70,7 @@ body {
     color: var(--white);
     display: flex;
     justify-content: space-between;
-    margin: 10px 25 px;
+    margin: 10px 25px;
 
     .img-container2 {
         display: flex;
