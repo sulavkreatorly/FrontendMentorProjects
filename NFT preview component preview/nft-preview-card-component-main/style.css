@@ -32,11 +32,12 @@ body {
     flex-direction: column;
     border-radius: 8px;
     box-shadow: 80px;
+    width: 400px;
 }
 
 
 .img-container {
-    margin: 30px;
+    margin: 20px;
     text-align: center;
     
     img {
