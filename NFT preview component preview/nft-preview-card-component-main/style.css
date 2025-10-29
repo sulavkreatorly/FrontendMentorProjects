@@ -1,5 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
 * {
     padding: 0;
     margin: 0;
     box-sizing: border-box;
+}
+
+:root {
+    --blue-500: hsl(215, 51%, 70%);
+    --cyan-400: hsl(178, 100%, 50%);
+    
+    --blue-950: hsl(217, 54%, 11%); /*main background*/
+    --blue-900: hsl(216, 50%, 16%); /*card background */
+    --blue-800:  hsl(215, 32%, 27%);
+    --white: hsl(0, 0%, 100%);
+    
+    --font-body: 18px;
+}
+
+body {
+    min-height: 100vh;
+    background-color: var(--blue-950);
 }
