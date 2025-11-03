@@ -1,17 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap');
+
 * {
     padding: 0;
     margin: 0;
     box-sizing: border-box;
 }
 
+:root {
+    --blue-100: hsl(225, 100%, 94%);
+    --blue-700: hsl(245, 75%, 52%);
+    --blue-50: hsl(225, 100%, 98%);
+    --gray-600: hsl(224, 23%, 55%);
+    --blue-950: hsl(223, 47%, 23%);
+}
+
 body {
     background-image: url(./images/pattern-background-desktop.svg);
     background-repeat: no-repeat;
     background-size: cover;
-
-   display: flex;
-   justify-content: center;
-   align-items: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .div-container {
@@ -25,7 +34,7 @@ body {
 }
 
 .body{
-    padding: 30px 40px;
+    padding: 20px 40px;
 
     .body-header {
         font-size: 24px;
@@ -35,5 +44,54 @@ body {
 
     .body-paragraph {
         padding: 0 50px;
+        color: var(--gray-600);
     }
 }
+
+.subscription {
+    background-color: var(--blue-50);
+    border-radius: 10px;
+    padding: 10px 20px;
+    margin-bottom: 25px;
+    display: flex;
+    gap: 10px;
+
+
+    .subscription-plan {
+        display: flex;
+        flex-direction: column;
+        padding: 5px 10px;
+
+        .annual-plan {
+            font-weight: 900;
+        }
+
+        .cost {
+            color: var(--gray-600);
+        }
+    }
+
+    .change {
+        padding-top: 10px;
+        padding-left: 50px;
+
+        a{
+            color: var(--blue-950);
+        }
+    }
+}
+
+
+.button-container {
+
+    .btn1{
+        background-color: var(--blue-700);
+        color: white;
+        padding: 15px 100px;
+        border: none;
+        border-radius: 10px;
+        font-weight: 600;
+        margin-bottom: 25px;
+    }
+}
+
