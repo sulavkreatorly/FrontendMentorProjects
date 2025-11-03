@@ -8,12 +8,32 @@ body {
     background-image: url(./images/pattern-background-desktop.svg);
     background-repeat: no-repeat;
     background-size: cover;
+
+   display: flex;
+   justify-content: center;
+   align-items: center;
 }
 
 .div-container {
     display: flex;
     flex-direction: column;
+    width: 450px;
+    background-color: white;
     justify-content: center;
     align-items: center;
     text-align: center;
+}
+
+.body{
+    padding: 30px 40px;
+
+    .body-header {
+        font-size: 24px;
+        font-weight: 900;
+        padding-bottom: 20px;
+    }
+
+    .body-paragraph {
+        padding: 0 50px;
+    }
 }
